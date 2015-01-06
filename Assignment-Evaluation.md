@@ -10,3 +10,4 @@ I loved the challenges, and surprised myself with how much I learned on the firs
 
 # Day 2
 
+Today was also seemed clear and precise with the info given. I think I just continue to learn more and more as we move along, and git was really put into perspective today. I also feel like I understand Methods/Functions very well now and how to use conditionals within those Functions/Methods.
