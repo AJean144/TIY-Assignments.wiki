@@ -2,3 +2,7 @@ A light bulb for me today was the reason why we would use interpolation vs conca
 
 Things I understand in Ruby: Strings, Intigers, Arrays and Hashes
 Things I understand in git: cd, ls, rmdir and pwd
+
+# Day 1
+
+A lightbulb went off when I realized how to iterate through a hash and set variables to call the key and/or the value 
