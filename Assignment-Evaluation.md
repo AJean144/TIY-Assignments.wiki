@@ -4,4 +4,4 @@ I cannot think of any way the topics could have been explained any better. Every
 
 # Additional Comments about Homework
 
-I loved the challenges, and surprised myself with how much I learned on the first day! The president_birthdays challenge was really fun and enlightening and judging from this first assignment, I know I will be learning a lot. 
+I loved the challenges, and surprised myself with how much I learned on the first day! The president_birthdays challenge was really fun and enlightening and judging from this first assignment, I know I will be learning a lot. The lecture was connected to the assignment for the most part, but there were somme challenges with methods and such that I don't think we covered. I enjoyed that overall because I had to research how Ruby works.I spent about 10 hrs on the whole thing when I only thought it would take about 7 or 8 hrs. 
