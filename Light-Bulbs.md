@@ -12,3 +12,4 @@ A lightbulb went off when I realized how to iterate through a hash and set varia
 # Day 2
 
 
+A lightbulb went off when the "or" operator was explained. Another lightbulb was when the return value was explained. I also had another lightbulb when parameters was explained.   
