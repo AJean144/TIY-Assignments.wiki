@@ -1,7 +1,12 @@
+# Day 1
+
 I actually found the pre-work very enlightening! I always wondered how the terminal works and the command line crash course really cleared things up for me. The "Learn to Program" book really taught me a lot and caused me to get a pretty clear grasp of how Ruby works. It truly met all of my expectations and the information seemed very clear cut to me. What really connected with me was the way the author explained the way methods and objects differ. The statement about a method would be considered a verb in english really made sense to me. 
 
 I cannot think of any way the topics could have been explained any better. Everything really just made sense to me and I didn't feel overwhelmed at all. The very beginning of the book of the book felt a little like a review for me (only because I took the "try Ruby" course on codeschool prior) but it became super informative for me not too many chapters in.   
 
-# Additional Comments about Homework
+### Additional Comments about Homework
 
 I loved the challenges, and surprised myself with how much I learned on the first day! The president_birthdays challenge was really fun and enlightening and judging from this first assignment, I know I will be learning a lot. The lecture was connected to the assignment for the most part, but there were somme challenges with methods and such that I don't think we covered. I enjoyed that overall because I had to research how Ruby works.I spent about 10 hrs on the whole thing when I only thought it would take about 7 or 8 hrs. 
+
+# Day 2
+
