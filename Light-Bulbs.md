@@ -18,4 +18,4 @@ A lightbulb went off when the "or" operator was explained. Another lightbulb was
 # Day 3
 
 
-My lightbulb moment was when I realized how programmers think!   
+My lightbulb moment was when I realized how programmers think! Figure out the simplest way to make this work and then the simplest way to break it. Continue this pattern with baby steps until everything works the way you expect it to work.  
