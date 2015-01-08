@@ -23,6 +23,8 @@ Today required all of my mental energy! The concept I understand, but the delive
 Overall I feel like I now realize how a programmer thinks and I must say, much respect to the developers out there!
 It will take me some practice, but I will get there!
 
-### end of day 2
+### end of day 3
+
+After attempting to complete the assignment I realized how effective the "simplest to fix simplest to break" approach is. I was able to look at each step one by one and find the next solution. I'm surprised to see things actually work and I am very thankful for the lesson, because I now feel like I understand how to think like a programmer.
 
   
