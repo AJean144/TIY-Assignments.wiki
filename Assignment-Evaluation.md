@@ -15,3 +15,14 @@ Today was also seemed clear and precise with the info given. I think I just cont
 ### end of day 2
 
 So after attempting to complete the assignment, I realized that programming takes a super large amount of brain power. 
+
+
+# Day 3
+
+Today required all of my mental energy! The concept I understand, but the delivery is something I must continue to work on. When we started calling functions from within itself, thats when I really started having a hard time following the code. The "self" call was pretty amazing also and I really enjoyed everything that I learned today.
+Overall I feel like I now realize how a programmer thinks and I must say, much respect to the developers out there!
+It will take me some practice, but I will get there!
+
+### end of day 2
+
+  
