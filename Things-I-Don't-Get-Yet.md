@@ -9,3 +9,8 @@ I still feel pretty good about the info that I've learned, but there were some c
 #Day 2
 
 So far I'm still feeling pretty good about everything and I don't feel "stuck" with anything at all at this point in time. 
+
+
+#Day 3
+
+I don't get how to start off a complex problem so easy and just figure out everything the hard stuff as we continue. What I mean by this is, once I accomplish the easy first steps, I can't think of what to do next after a while.
