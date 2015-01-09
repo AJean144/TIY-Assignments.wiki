@@ -18,4 +18,9 @@ A lightbulb went off when the "or" operator was explained. Another lightbulb was
 # Day 3
 
 
-My lightbulb moment was when I realized how programmers think! Figure out the simplest way to make this work and then the simplest way to break it. Continue this pattern with baby steps until everything works the way you expect it to work.  
+My lightbulb moment was when I realized how programmers think! Figure out the simplest way to make this work and then the simplest way to break it. Continue this pattern with baby steps until everything works the way you expect it to work.
+
+# Day 4
+
+Once again I feel like my lightbulb moment was when I realized how to think like a programmer. Another lightbulb was creating the tic-tac-toe game, and understanding the level of complexity and detail it takes to make a simple game.
+  
