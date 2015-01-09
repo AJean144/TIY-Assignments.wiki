@@ -14,3 +14,7 @@ So far I'm still feeling pretty good about everything and I don't feel "stuck" w
 #Day 3
 
 I don't get how to start off a complex problem so easy and just figure out everything the hard stuff as we continue. What I mean by this is, once I accomplish the easy first steps, I can't think of what to do next after a while.
+
+# Day 4
+
+I know I said that I didn't understand how to start off a complex problem on day 3, but it turns out that I do. Right now I feel really good about everything and I don't feel stuck at all with anything yet.
