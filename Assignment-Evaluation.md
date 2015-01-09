@@ -4,7 +4,7 @@ I actually found the pre-work very enlightening! I always wondered how the termi
 
 I cannot think of any way the topics could have been explained any better. Everything really just made sense to me and I didn't feel overwhelmed at all. The very beginning of the book of the book felt a little like a review for me (only because I took the "try Ruby" course on codeschool prior) but it became super informative for me not too many chapters in.   
 
-### Additional Comments about Homework
+### End of day 1
 
 I loved the challenges, and surprised myself with how much I learned on the first day! The president_birthdays challenge was really fun and enlightening and judging from this first assignment, I know I will be learning a lot. The lecture was connected to the assignment for the most part, but there were somme challenges with methods and such that I don't think we covered. I enjoyed that overall because I had to research how Ruby works.I spent about 10 hrs on the whole thing when I only thought it would take about 7 or 8 hrs. 
 
@@ -12,7 +12,7 @@ I loved the challenges, and surprised myself with how much I learned on the firs
 
 Today was also seemed clear and precise with the info given. I think I just continue to learn more and more as we move along, and git was really put into perspective today. I also feel like I understand Methods/Functions very well now and how to use conditionals within those Functions/Methods.
 
-### end of day 2
+### End of day 2
 
 So after attempting to complete the assignment, I realized that programming takes a super large amount of brain power. 
 
@@ -23,8 +23,12 @@ Today required all of my mental energy! The concept I understand, but the delive
 Overall I feel like I now realize how a programmer thinks and I must say, much respect to the developers out there!
 It will take me some practice, but I will get there!
 
-### end of day 3
+### End of day 3
 
 After attempting to complete the assignment I realized how effective the "simplest to fix simplest to break" approach is. I was able to look at each step one by one and find the next solution. I'm surprised to see things actually work and I am very thankful for the lesson, because I now feel like I understand how to think like a programmer.
 
-  
+# Day 4
+
+I really appreciate this experience for starters and this assignment really made me understand that it's okay if I don't understand how to solve all of the problems right away. The numbers to words challenge taught me that I MUST take baby-steps and only figure out the very next possible solution and to just forget about how everything else will work. After a point, there will always be a pattern and once you notice the pattern, your half way there!
+
+### End of day 4  
