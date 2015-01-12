@@ -31,4 +31,14 @@ After attempting to complete the assignment I realized how effective the "simple
 
 I really appreciate this experience for starters and this assignment really made me understand that it's okay if I don't understand how to solve all of the problems right away. The numbers to words challenge taught me that I MUST take baby-steps and only figure out the very next possible solution and to just forget about how everything else will work. After a point, there will always be a pattern and once you notice the pattern, your half way there!
 
-### End of day 4  
+### End of day 4
+
+The blackjack game was not easy at all and we still have a long way to go in order to complete it.
+
+#Day 5
+
+This was a lab day and we spent the day trying to create the blackjack game
+
+# Day 6
+
+We continue with the construction of the blackjack game. We made some pretty good progress with Brian's help and now we need to progress and build more to the game using the test files we had to create. 
