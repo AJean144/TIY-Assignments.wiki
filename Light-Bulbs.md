@@ -23,4 +23,12 @@ My lightbulb moment was when I realized how programmers think! Figure out the si
 # Day 4
 
 Once again I feel like my lightbulb moment was when I realized how to think like a programmer. Another lightbulb was creating the tic-tac-toe game, and understanding the level of complexity and detail it takes to make a simple game.
+
+#Day 5
+
+The lightbulbs didn't go off today, just a bunch of failed attempts at building the blackjack game
+
+#Day 6
+
+My lightbulb moment for today was when I realized how the test file and the game file actually work with each other. The test file is where we input what we would like to see the game put out and the game file is where the actual code with all of it's variables and functions live.
   
