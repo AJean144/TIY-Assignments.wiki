@@ -18,3 +18,11 @@ I don't get how to start off a complex problem so easy and just figure out every
 # Day 4
 
 I know I said that I didn't understand how to start off a complex problem on day 3, but it turns out that I do. Right now I feel really good about everything and I don't feel stuck at all with anything yet.
+
+# Day 5
+
+I don't get how to start off on this blackjack game...
+
+#Day 6
+
+I feel like I'm caught up now after my lightbulb moment today!
