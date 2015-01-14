@@ -26,3 +26,7 @@ I don't get how to start off on this blackjack game...
 #Day 6
 
 I feel like I'm caught up now after my lightbulb moment today!
+
+# Day 7
+
+I still feel good about everything we've gone over thus far and I don't feel stuck at all.
