@@ -31,4 +31,8 @@ The lightbulbs didn't go off today, just a bunch of failed attempts at building 
 #Day 6
 
 My lightbulb moment for today was when I realized how the test file and the game file actually work with each other. The test file is where we input what we would like to see the game put out and the game file is where the actual code with all of it's variables and functions live.
+
+# Day 7
+
+My lightbulb moment was when it really dawned on me about creating classes and giving it the ability to do things with def.
   
