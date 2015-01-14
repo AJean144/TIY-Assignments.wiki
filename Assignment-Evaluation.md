@@ -42,3 +42,7 @@ This was a lab day and we spent the day trying to create the blackjack game
 # Day 6
 
 We continue with the construction of the blackjack game. We made some pretty good progress with Brian's help and now we need to progress and build more to the game using the test files we had to create. 
+
+# Day 7 
+
+I feel like I'm learning a lot and things are really starting to make sense
