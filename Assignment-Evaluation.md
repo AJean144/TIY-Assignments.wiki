@@ -46,3 +46,7 @@ We continue with the construction of the blackjack game. We made some pretty goo
 # Day 7 
 
 I feel like I'm learning a lot and things are really starting to make sense
+
+# Day 8
+
+We learned a lot of new things today like the spaceship operator and how to use the `.uniq` method. I really feel like my understanding of Ruby grows more each day and today's assignment was deep. The real estate program that we built today was well thought out and things seem to get easier to understand in time. I was impressed when I noticed that the class and I were able to keep up and I think that says a lot about how far we've all come. 
