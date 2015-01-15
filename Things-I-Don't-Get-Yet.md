@@ -30,3 +30,7 @@ I feel like I'm caught up now after my lightbulb moment today!
 # Day 7
 
 I still feel good about everything we've gone over thus far and I don't feel stuck at all.
+
+# Day 8
+
+I don't really feel stuck on anything, but it's more like wanting to be able to build things like how we build things in the class. I know that will come in time...
