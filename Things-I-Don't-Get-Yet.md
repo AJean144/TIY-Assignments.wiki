@@ -34,3 +34,8 @@ I still feel good about everything we've gone over thus far and I don't feel stu
 # Day 8
 
 I don't really feel stuck on anything, but it's more like wanting to be able to build things like how we build things in the class. I know that will come in time...
+
+# Day 12
+
+
+I don't understand what subclasses are as of yet
