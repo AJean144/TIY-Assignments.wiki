@@ -50,3 +50,8 @@ I feel like I'm learning a lot and things are really starting to make sense
 # Day 8
 
 We learned a lot of new things today like the spaceship operator and how to use the `.uniq` method. I really feel like my understanding of Ruby grows more each day and today's assignment was deep. The real estate program that we built today was well thought out and things seem to get easier to understand in time. I was impressed when I noticed that the class and I were able to keep up and I think that says a lot about how far we've all come. 
+
+
+# Day 12
+
+Today we learned how to make a class inherit from an external file. The info defined within the file can be used in the new class being created. The example was the comparison of an employee and a supervisor and the supervisor had a lot of similarities to the employee, with minor differences. The way how you cause a class to inherit the data within another file is to create the class like this `class Supervisor < Employee` and the employee within that code is the actual name of the file. It works the same way the test file inherits from MiniTest like so `class DealerTest < MiniTest::Unit::TestCase`... Today was pretty very informative and I am feeling a lot better about the material we've learned so far. 
