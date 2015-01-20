@@ -38,4 +38,4 @@ I don't really feel stuck on anything, but it's more like wanting to be able to 
 # Day 12
 
 
-I don't understand what subclasses are as of yet
+I don't understand what koans' about_sandwich_code.rb, about_scoring_project.rb, about_classes.rb
