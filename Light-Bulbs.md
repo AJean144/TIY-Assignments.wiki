@@ -39,3 +39,7 @@ My lightbulb moment was when it really dawned on me about creating classes and g
 # Day 8
 
 The lightbulb moment for today was seeing just how important it is to name your methods and variables appropriately. After the code was written it was extremely easy to parse and that really stood out to me.   
+
+# Day 12
+
+No major lightbulbs today... I enjoyed the new things we went over like understanding the superclass etc... 
