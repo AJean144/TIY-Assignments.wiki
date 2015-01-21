@@ -39,3 +39,7 @@ I don't really feel stuck on anything, but it's more like wanting to be able to 
 
 
 I don't understand what koans' about_sandwich_code.rb, about_scoring_project.rb, about_classes.rb
+
+# Day 13
+
+I feel up to speed with everything at this point
