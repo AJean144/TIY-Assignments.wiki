@@ -43,3 +43,7 @@ The lightbulb moment for today was seeing just how important it is to name your 
 # Day 12
 
 No major lightbulbs today... I enjoyed the new things we went over like understanding the superclass etc... 
+
+# Day 13
+
+I think just learning the way Ruby works with HTML was a lightbulb for me today
