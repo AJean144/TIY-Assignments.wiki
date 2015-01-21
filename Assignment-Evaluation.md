@@ -55,3 +55,7 @@ We learned a lot of new things today like the spaceship operator and how to use 
 # Day 12
 
 Today we learned how to make a class inherit from an external file. The info defined within the file can be used in the new class being created. The example was the comparison of an employee and a supervisor and the supervisor had a lot of similarities to the employee, with minor differences. The way how you cause a class to inherit the data within another file is to create the class like this `class Supervisor < Employee` and the employee within that code is the actual name of the file. It works the same way the test file inherits from MiniTest like so `class DealerTest < MiniTest::Unit::TestCase`... Today was pretty very informative and I am feeling a lot better about the material we've learned so far. 
+
+# Day 13
+
+Finally getting to HTML and using some Ruby to manipulate it! I really enjoyed today's lecture and I'm excited to finally get back to some visuals. Now we're able to use all of the back-end knowledge we've acquired over the weeks and apply it to the web.    
