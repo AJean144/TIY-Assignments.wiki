@@ -43,3 +43,7 @@ I don't understand what koans' about_sandwich_code.rb, about_scoring_project.rb,
 # Day 13
 
 I feel up to speed with everything at this point
+
+# Day 16
+
+SQL isn't something I was able to just get right away. I understand the logic, but it's pretty advanced stuff. I know I will get it with practice though.
