@@ -58,4 +58,8 @@ Today we learned how to make a class inherit from an external file. The info def
 
 # Day 13
 
-Finally getting to HTML and using some Ruby to manipulate it! I really enjoyed today's lecture and I'm excited to finally get back to some visuals. Now we're able to use all of the back-end knowledge we've acquired over the weeks and apply it to the web.    
+Finally getting to HTML and using some Ruby to manipulate it! I really enjoyed today's lecture and I'm excited to finally get back to some visuals. Now we're able to use all of the back-end knowledge we've acquired over the weeks and apply it to the web.
+
+# Day 16
+
+Today we looked at databases and SQLite for the first time and it's some powerful stuff. I am loving everything that I've learned so far at The Iron Yard and this addition lecture is knowledge that I definitely appreciate. Today was super informative and I'm excited about learning more SQL and how to use Ruby with databases.      
