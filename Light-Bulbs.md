@@ -47,3 +47,7 @@ No major lightbulbs today... I enjoyed the new things we went over like understa
 # Day 13
 
 I think just learning the way Ruby works with HTML was a lightbulb for me today
+
+# Day 16
+
+I think the whole day was a huge light bulb for me and actually seeing SQL in action and learning what it is used for really drove things home for me.
