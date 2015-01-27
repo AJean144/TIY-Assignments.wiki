@@ -47,3 +47,7 @@ I feel up to speed with everything at this point
 # Day 16
 
 SQL isn't something I was able to just get right away. I understand the logic, but it's pretty advanced stuff. I know I will get it with practice though.
+
+# Day 17
+
+I'm still in the process of grasping the querying concept through SQLite3 and even Rails
