@@ -51,3 +51,7 @@ I think just learning the way Ruby works with HTML was a lightbulb for me today
 # Day 16
 
 I think the whole day was a huge light bulb for me and actually seeing SQL in action and learning what it is used for really drove things home for me.
+
+# Day 17
+
+Seeing the visual example for SQLite3 on http://dbdsgnr.appspot.com/app was really my light bulb moment today.
