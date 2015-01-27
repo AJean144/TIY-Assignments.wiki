@@ -62,4 +62,8 @@ Finally getting to HTML and using some Ruby to manipulate it! I really enjoyed t
 
 # Day 16
 
-Today we looked at databases and SQLite for the first time and it's some powerful stuff. I am loving everything that I've learned so far at The Iron Yard and this addition lecture is knowledge that I definitely appreciate. Today was super informative and I'm excited about learning more SQL and how to use Ruby with databases.      
+Today we looked at databases and SQLite for the first time and it's some powerful stuff. I am loving everything that I've learned so far at The Iron Yard and this addition lecture is knowledge that I definitely appreciate. Today was super informative and I'm excited about learning more SQL and how to use Ruby with databases.   
+
+# Day 17
+
+Today was a lot of info to take in... We did some SQLite3 and played with data bases again until we finally installed Rails. Then we learned how to query data bases using Rails and that was a lot easier. I truly feel empowered with this new knowledge of data bases and I believe today's lecture was a very valuable lesson.   
