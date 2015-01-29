@@ -55,3 +55,7 @@ I think the whole day was a huge light bulb for me and actually seeing SQL in ac
 # Day 17
 
 Seeing the visual example for SQLite3 on http://dbdsgnr.appspot.com/app was really my light bulb moment today.
+
+# Day 18
+
+No real light bulb moments today
