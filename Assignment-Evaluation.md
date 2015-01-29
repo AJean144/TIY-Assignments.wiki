@@ -66,4 +66,8 @@ Today we looked at databases and SQLite for the first time and it's some powerfu
 
 # Day 17
 
-Today was a lot of info to take in... We did some SQLite3 and played with data bases again until we finally installed Rails. Then we learned how to query data bases using Rails and that was a lot easier. I truly feel empowered with this new knowledge of data bases and I believe today's lecture was a very valuable lesson.   
+Today was a lot of info to take in... We did some SQLite3 and played with data bases again until we finally installed Rails. Then we learned how to query data bases using Rails and that was a lot easier. I truly feel empowered with this new knowledge of data bases and I believe today's lecture was a very valuable lesson.
+
+# Day 18
+
+Today was rough going through, we went through databases and I realize that this is some very powerful information. I understand the importance of databases and how to query through them using SQL and/or Rails, but setting up databases and updating them is was very hard for me to grasp.    
