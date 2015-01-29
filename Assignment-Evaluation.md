@@ -70,4 +70,8 @@ Today was a lot of info to take in... We did some SQLite3 and played with data b
 
 # Day 18
 
-Today was rough going through, we went through databases and I realize that this is some very powerful information. I understand the importance of databases and how to query through them using SQL and/or Rails, but setting up databases and updating them is was very hard for me to grasp.    
+Today was rough going through, we went through databases and I realize that this is some very powerful information. I understand the importance of databases and how to query through them using SQL and/or Rails, but setting up databases and updating them is was very hard for me to grasp.
+
+# Day 19
+
+This was a very informative week now that we know about databases and Rails. Today's lecture really opened my eyes to the power of data and the impressive things you can do with this knowledge.    
