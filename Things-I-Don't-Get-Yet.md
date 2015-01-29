@@ -55,3 +55,7 @@ I'm still in the process of grasping the querying concept through SQLite3 and ev
 # Day 18
 
 I don't get how to setup a database through Rails. I'm having a hard time grasping the concept of when to migrate, how to connect databases so that they correspond with each other and the order on when to do what.  
+
+# Day 19
+
+I'm still a little fuzzy on how to set up the data bases, but I'm feeling a lot better after today.
