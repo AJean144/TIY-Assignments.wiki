@@ -51,3 +51,7 @@ SQL isn't something I was able to just get right away. I understand the logic, b
 # Day 17
 
 I'm still in the process of grasping the querying concept through SQLite3 and even Rails
+
+# Day 18
+
+I don't get how to setup a database through Rails. I'm having a hard time grasping the concept of when to migrate, how to connect databases so that they correspond with each other and the order on when to do what.  
