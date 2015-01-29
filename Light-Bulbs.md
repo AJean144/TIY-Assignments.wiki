@@ -59,3 +59,7 @@ Seeing the visual example for SQLite3 on http://dbdsgnr.appspot.com/app was real
 # Day 18
 
 No real light bulb moments today
+
+# Day 19
+
+My light bulb moment from today was finally understanding how the info we've learned from day one will be used within the real world.  
