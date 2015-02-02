@@ -62,4 +62,8 @@ No real light bulb moments today
 
 # Day 19
 
-My light bulb moment from today was finally understanding how the info we've learned from day one will be used within the real world.  
+My light bulb moment from today was finally understanding how the info we've learned from day one will be used within the real world.
+
+# Day 20
+
+Lightbulb moment of the day was understanding how the MVC looks in action and basically how the internet works.   
