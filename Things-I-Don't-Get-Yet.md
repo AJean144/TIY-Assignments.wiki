@@ -59,3 +59,7 @@ I don't get how to setup a database through Rails. I'm having a hard time graspi
 # Day 19
 
 I'm still a little fuzzy on how to set up the data bases, but I'm feeling a lot better after today.
+
+# Day 20
+
+I feel pretty confident about everything that we've gone over thus far and I know things will start to feel more natural with practice.
