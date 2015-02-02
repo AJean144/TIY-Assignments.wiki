@@ -74,4 +74,8 @@ Today was rough going through, we went through databases and I realize that this
 
 # Day 19
 
-This was a very informative week now that we know about databases and Rails. Today's lecture really opened my eyes to the power of data and the impressive things you can do with this knowledge.    
+This was a very informative week now that we know about databases and Rails. Today's lecture really opened my eyes to the power of data and the impressive things you can do with this knowledge.
+
+# Day 20
+
+Today's lecture was super informative and I am slowly starting to feel like web developer. Starting off with the NFL API database assignment from the weekend and and learning about seeding files makes things a lot easier and really cleared up any gaps of understanding I had. I enjoyed today's lecture and I'm excited to see what else we'll be learning within the near future.    
