@@ -63,3 +63,7 @@ I'm still a little fuzzy on how to set up the data bases, but I'm feeling a lot 
 # Day 20
 
 I feel pretty confident about everything that we've gone over thus far and I know things will start to feel more natural with practice.
+
+# Day 22
+
+I was stuck on a few things on day 21, but today I feel like I do not have any gaps in my understanding.
