@@ -66,4 +66,8 @@ My light bulb moment from today was finally understanding how the info we've lea
 
 # Day 20
 
-Lightbulb moment of the day was understanding how the MVC looks in action and basically how the internet works.   
+Lightbulb moment of the day was understanding how the MVC looks in action and basically how the internet works. 
+
+# Day 22
+
+Lightbulb moment of the day... I understand MVC   
