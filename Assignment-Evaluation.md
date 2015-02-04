@@ -78,4 +78,8 @@ This was a very informative week now that we know about databases and Rails. Tod
 
 # Day 20
 
-Today's lecture was super informative and I am slowly starting to feel like web developer. Starting off with the NFL API database assignment from the weekend and and learning about seeding files makes things a lot easier and really cleared up any gaps of understanding I had. I enjoyed today's lecture and I'm excited to see what else we'll be learning within the near future.    
+Today's lecture was super informative and I am slowly starting to feel like web developer. Starting off with the NFL API database assignment from the weekend and and learning about seeding files makes things a lot easier and really cleared up any gaps of understanding I had. I enjoyed today's lecture and I'm excited to see what else we'll be learning within the near future.
+
+# Day 22
+
+So it's been pretty busy so I skipped a day (not purposely), but I must say that I am really loving the new info we are learning. I feel like we are very close to being able to build anything. Today's lecture cleared up all of the gaps I had in my understanding of MVC and now with a little practice I'm ready to build stuff!      
