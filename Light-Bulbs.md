@@ -70,4 +70,8 @@ Lightbulb moment of the day was understanding how the MVC looks in action and ba
 
 # Day 22
 
-Lightbulb moment of the day... I understand MVC   
+Lightbulb moment of the day... I understand MVC
+
+# Day 23
+
+Learning how to create user login and signup   
