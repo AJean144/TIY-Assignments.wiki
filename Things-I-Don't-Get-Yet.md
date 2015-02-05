@@ -67,3 +67,7 @@ I feel pretty confident about everything that we've gone over thus far and I kno
 # Day 22
 
 I was stuck on a few things on day 21, but today I feel like I do not have any gaps in my understanding.
+
+# Day 23
+
+I still feel comfortable with everything I've learned thus far
