@@ -82,4 +82,8 @@ Today's lecture was super informative and I am slowly starting to feel like web 
 
 # Day 22
 
-So it's been pretty busy so I skipped a day (not purposely), but I must say that I am really loving the new info we are learning. I feel like we are very close to being able to build anything. Today's lecture cleared up all of the gaps I had in my understanding of MVC and now with a little practice I'm ready to build stuff!      
+So it's been pretty busy so I skipped a day (not purposely), but I must say that I am really loving the new info we are learning. I feel like we are very close to being able to build anything. Today's lecture cleared up all of the gaps I had in my understanding of MVC and now with a little practice I'm ready to build stuff!
+
+# Day 23
+
+Today's lecture cleared up a lot and I appreciate all of the knowledge my instructor is giving to the class. I feel like I'm understanding the MVC more and more and now it'll just take some experience to perfect Rails.       
